@@ -14,11 +14,11 @@
 cargo run --release
 ```
 
-Board size and cell size are set as constants at the top of `main.rs` — bump `BOARD_WIDTH` for a bigger grid, adjust `CELL_SIZE` to keep the window a sane size.
+Board size and cell size are set as constants at the top of `main.rs`  bump `BOARD_WIDTH` for a bigger grid, adjust `CELL_SIZE` to keep the window a sane size.
 
 ## Notes
 
-Built mostly as an exercise to get comfortable with Rust — ownership, iterators, and a `Display` impl.  
+Built mostly as an exercise to get comfortable with Rust   
 
 ## License
 
